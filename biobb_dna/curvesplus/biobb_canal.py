@@ -77,7 +77,8 @@ class Canal(BiobbObject):
         """Execute the :class:`Canal <biobb_dna.curvesplus.biobb_canal.Canal>` object."""
 
         if self.sequence is None:
-            if self.stage_io_dict['in']['input_lis_file'] is None:
+            # optional input: not in stage_io_dict when it is not given
+            if self.stage_io_dict['in'].get('input_lis_file') is None:
                 raise RuntimeError(
                     "if no sequence is passed in the configuration, "
                     "you must at least specify `input_lis_file` "

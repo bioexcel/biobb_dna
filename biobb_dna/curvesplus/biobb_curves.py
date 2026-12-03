@@ -143,15 +143,15 @@ class Curves(BiobbObject):
 
         # define temporary file names
         tmp_struc_input = self.stage_io_dict['in']['input_struc_path']
-        if self.stage_io_dict['in']['input_top_path'] is not None:
-            tmp_top_input = self.stage_io_dict['in']['input_top_path']
+        # optional input: not in stage_io_dict when it is not given
+        tmp_top_input = self.stage_io_dict['in'].get('input_top_path')
 
         # create intructions
         instructions = [
             f"{self.binary_path} <<! ",
             "&inp",
             f"  file={tmp_struc_input},"]
-        if self.stage_io_dict['in']['input_top_path'] is not None:
+        if tmp_top_input is not None:
             # add topology file if needed
             fu.log('Appending provided topology to command',
                    self.out_log, self.global_log)
