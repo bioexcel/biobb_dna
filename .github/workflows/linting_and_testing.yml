@@ -24,7 +24,7 @@ jobs:
   lint_and_test:
     strategy:
       matrix:
-        os: [mmbswarm]
+        os: [ubuntu-latest]
         python-version: ["3.11", "3.12", "3.13"]
     runs-on: ${{ matrix.os }}
     steps:
@@ -140,6 +140,10 @@ jobs:
         shell: bash -l {0}
         run: |
           genbadge flake8 --name "Flake8" --input-file ./reports/flake8/flake8stats.txt  --output-file ./reports/flake8/flake8badge.svg
+
+      - name: Download the canion test input
+        # THGA_K.cdi (436 MB) is not in the repository: it is an asset of the releases
+        run: wget -q https://github.com/bioexcel/biobb_dna/releases/download/assets/THGA_K.cdi -O biobb_dna/test/data/curvesplus/THGA_K.cdi
 
       - name: Run tests
         shell: bash -l {0}
