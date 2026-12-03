@@ -68,7 +68,7 @@ class Canion(BiobbObject):
 
     def __init__(
             self, input_cdi_path: str, input_afr_path: str, input_avg_struc_path: str,
-            output_zip_path: Optional[str] = None, properties: Optional[dict] = None, **kwargs) -> None:
+            output_zip_path: str, properties: Optional[dict] = None, **kwargs) -> None:
         super().__init__(**locals())
 
         # Properties specific for BB

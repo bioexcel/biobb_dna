@@ -64,8 +64,8 @@ class Canal(BiobbObject):
             * schema: http://edamontology.org/EDAM.owl
     """
 
-    def __init__(self, input_cda_file: str, input_lis_file: Optional[str] = None,
-                 output_zip_path: Optional[str] = None, properties: Optional[dict] = None, **kwargs) -> None:
+    def __init__(self, input_cda_file: str, output_zip_path: str,
+                 input_lis_file: Optional[str] = None, properties: Optional[dict] = None, **kwargs) -> None:
         super().__init__(**locals())
 
         # Properties specific for BB
