@@ -207,7 +207,7 @@ Config parameters for this building block:
 * **container_image** (*string*): (cmip/cmip:latest) Container Image identifier.
 * **container_volume_path** (*string*): (/data) Path to an internal directory in the container.
 * **container_user_id** (*string*): (None) User number id to be mapped inside the container.
-* **container_shell_path** (*string*): (/bin/bash) Path to the binary executable of the container shell.
+* **container_shell_path** (*string*): (/bin/bash -c) Path to the binary executable of the container shell.
 ### YAML
 #### [Common config file](https://github.com/bioexcel/biobb_dna/blob/master/biobb_dna/test/data/config/config_biobb_canal.yml)
 ```python
@@ -349,7 +349,7 @@ Config parameters for this building block:
 * **container_image** (*string*): (cmip/cmip:latest) Container Image identifier.
 * **container_volume_path** (*string*): (/data) Path to an internal directory in the container.
 * **container_user_id** (*string*): (None) User number id to be mapped inside the container.
-* **container_shell_path** (*string*): (/bin/bash) Path to the binary executable of the container shell.
+* **container_shell_path** (*string*): (/bin/bash -c) Path to the binary executable of the container shell.
 ### YAML
 #### [Common config file](https://github.com/bioexcel/biobb_dna/blob/master/biobb_dna/test/data/config/config_biobb_canion.yml)
 ```python
@@ -500,7 +500,7 @@ Config parameters for this building block:
 * **container_image** (*string*): (cmip/cmip:latest) Container Image identifier.
 * **container_volume_path** (*string*): (/data) Path to an internal directory in the container.
 * **container_user_id** (*string*): (None) User number id to be mapped inside the container.
-* **container_shell_path** (*string*): (/bin/bash) Path to the binary executable of the container shell.
+* **container_shell_path** (*string*): (/bin/bash -c) Path to the binary executable of the container shell.
 ### YAML
 #### [Common config file](https://github.com/bioexcel/biobb_dna/blob/master/biobb_dna/test/data/config/config_biobb_curves.yml)
 ```python
